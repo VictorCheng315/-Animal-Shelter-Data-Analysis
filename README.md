@@ -1,8 +1,8 @@
-🐾 Austin Animal Shelter Data Analysis
+# Austin Animal Shelter Data Analysis
 
 This project explores intake and outcome data from the Austin Animal Center to uncover insights that can improve animal welfare and shelter operations. By analyzing multiple datasets, applying statistical hypothesis testing, and visualizing results, the project highlights patterns in animal intakes, outcomes, and lengths of stay.
 
-📌 Research Questions
+## Research Questions
 
 How do intake types correlate with outcomes?
 Examined adoption, transfer, euthanasia, and return trends across different intake types.
@@ -13,7 +13,7 @@ Identified peaks (e.g., May–July) and yearly differences, including the COVID-
 Is there a significant difference in length of stay by intake type?
 Conducted hypothesis testing to compare stay durations across categories.
 
-🎯 Motivation
+## Motivation
 
 Understanding intake–outcome relationships helps shelters:
 
@@ -25,7 +25,7 @@ Improve timely adoptions or transfers
 
 Plan staffing and resources during seasonal peaks
 
-🛠️ Data & Methods
+## Data & Methods
 
 Datasets:
 
@@ -43,7 +43,7 @@ Data visualization (matplotlib, seaborn)
 
 Statistical hypothesis testing (t-tests, Levene’s, Shapiro-Wilk, Bonferroni correction)
 
-📊 Key Results
+## Key Results
 
 Intake vs. Outcome:
 
@@ -67,7 +67,7 @@ Owner-surrendered, wildlife, euthanasia requests → shorter stays
 
 Public assist & abandoned animals → no significant difference
 
-⚠️ Limitations
+## Limitations
 
 Large sample sizes may distort p-values.
 
@@ -75,7 +75,7 @@ Findings are specific to Austin Animal Center and may not generalize.
 
 External factors (COVID-19, community policies) influence outcomes.
 
-🚀 Technologies Used
+## Technologies Used
 
 Python (pandas, numpy, matplotlib, seaborn)
 
